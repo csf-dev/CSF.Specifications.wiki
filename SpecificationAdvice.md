@@ -10,6 +10,7 @@ On the other hand, imagine if this application operated internationally, where t
 
 ```csharp
 using CSF.Specifications;
+using System.Linq.Expressions;
 
 public class CanOrderBeer : ISpecificationExpression<Person>
 {
@@ -40,6 +41,7 @@ It is *perfectly reasonable* to create a specification class which does no more 
 
 ```csharp
 using CSF.Specifications;
+using System.Linq.Expressions;
 
 public class InvoicesToSendForDebtCollection : ISpecificationExpression<Invoice>
 {
