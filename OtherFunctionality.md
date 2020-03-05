@@ -32,7 +32,7 @@ The functionality available there is:
 * `Create<T>` is a convenience for creating expressions without excessive casting
 * `And<T>` composes two expressions using a logical **AND**
 * `Or<T>` composes two expressions using a logical **OR**
-* `Not<T>` negates an expression; a logical **AND**
+* `Not<T>` negates an expression; a logical **NOT**
 * `Compose<T>` allows custom composition of two expressions, using a custom composition function
 
 Note that the composition functions in this class use an ORM-safe mechanism of parameter-rebinding. This should mean that composed expressions are safe to use in ORMs such as NHibernate or Entity Framework.
