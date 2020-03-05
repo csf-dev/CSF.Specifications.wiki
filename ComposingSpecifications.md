@@ -19,4 +19,4 @@ var sixOrLess = overSix.Not();
 * Composing two specification expressions, or using `Not` with an expression, will create *a new specification expression*
 * Composing two specification functions, or a combination of an expression and a function, or using `Not` with a function will create *a new specification function*
 
-[dynamic specification expressions]: OtherFunctionality#Dynamic_Specifications
+[dynamic specification expressions]: OtherFunctionality#Dynamic-Specifications
